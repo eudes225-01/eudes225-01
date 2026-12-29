@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 254" role="img" aria-labelledby="title desc">
+  <title id="title">Stack technique</title>
+  <desc id="desc">Front-end : HTML5, CSS3, JavaScript, React. Back-end : Node.js, PHP, Laravel, API REST. Données et déploiement : MySQL, Git, GitHub, Vercel, GitHub Pages.</desc>
+  <defs><linearGradient id="accent"><stop stop-color="#6485ff"/><stop offset=".55" stop-color="#a56aff"/><stop offset="1" stop-color="#30d4e8"/></linearGradient></defs>
+  <rect x="1" y="1" width="998" height="252" rx="16" fill="#111827" stroke="#394769"/>
+  <g font-family="Segoe UI,Arial,sans-serif" font-size="16">
+    <g fill="#b9c8eb" font-weight="600"><text x="26" y="49">Front-end</text><text x="26" y="121">Back-end</text><text x="26" y="193">Données &amp; mise en ligne</text></g>
+    <g fill="#202c46" stroke="#425579">
+      <rect x="234" y="22" width="105" height="40" rx="9"/><rect x="349" y="22" width="105" height="40" rx="9"/><rect x="464" y="22" width="146" height="40" rx="9"/><rect x="620" y="22" width="105" height="40" rx="9"/>
+      <rect x="234" y="94" width="105" height="40" rx="9"/><rect x="349" y="94" width="105" height="40" rx="9"/><rect x="464" y="94" width="105" height="40" rx="9"/><rect x="579" y="94" width="115" height="40" rx="9"/>
+      <rect x="234" y="166" width="95" height="40" rx="9"/><rect x="339" y="166" width="70" height="40" rx="9"/><rect x="419" y="166" width="100" height="40" rx="9"/><rect x="529" y="166" width="95" height="40" rx="9"/><rect x="634" y="166" width="145" height="40" rx="9"/>
+    </g>
+    <g fill="#f0f3ff" text-anchor="middle">
+      <text x="286" y="48">HTML5</text><text x="401" y="48">CSS3</text><text x="537" y="48">JavaScript</text><text x="672" y="48">React</text>
+      <text x="286" y="120">Node.js</text><text x="401" y="120">PHP</text><text x="516" y="120">Laravel</text><text x="636" y="120">API REST</text>
+      <text x="281" y="192">MySQL</text><text x="374" y="192">Git</text><text x="469" y="192">GitHub</text><text x="576" y="192">Vercel</text><text x="706" y="192">GitHub Pages</text>
+    </g>
+  </g>
+  <path d="M26 80h948M26 152h948" stroke="#394769"/><rect x="26" y="231" width="948" height="2" fill="url(#accent)" opacity=".65"/>
+</svg>
