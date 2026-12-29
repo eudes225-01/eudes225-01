@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" role="img" aria-labelledby="title desc">
+  <title id="title">Terminal développeur</title>
+  <desc id="desc">Jean-Eudes Avocegamou, développeur full stack. Domaines : applications web, API REST et bases de données.</desc>
+  <defs>
+    <linearGradient id="line"><stop stop-color="#6485ff"/><stop offset=".5" stop-color="#b06aff"/><stop offset="1" stop-color="#29dce8"/></linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#798bcb" opacity=".24"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="998" height="278" rx="17" fill="#0b1225" stroke="#44547e"/>
+  <path d="M18 1h964a17 17 0 0 1 17 17v26H1V18A17 17 0 0 1 18 1Z" fill="#1a2540"/>
+  <g><circle cx="24" cy="23" r="6" fill="#ff7288"/><circle cx="45" cy="23" r="6" fill="#ffc56e"/><circle cx="66" cy="23" r="6" fill="#34d6aa"/></g>
+  <text x="500" y="28" fill="#b6c4e9" text-anchor="middle" font-family="Consolas,monospace" font-size="15">eudes225-01 / developer</text>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="19">
+    <text x="28" y="79" fill="#50e1e7">➜</text><text x="57" y="79" fill="#a990ff">~</text><text x="85" y="79" fill="#edf2ff">whoami</text>
+    <text x="28" y="109" fill="#e2e8ff">Jean-Eudes AVOCEGAMOU</text>
+    <text x="28" y="148" fill="#50e1e7">➜</text><text x="57" y="148" fill="#a990ff">~</text><text x="85" y="148" fill="#edf2ff">cat stack.json</text>
+    <text x="28" y="180" fill="#b5a1ff">role</text><text x="165" y="180" fill="#c8f6ed">"Full Stack Web Developer"</text>
+    <text x="28" y="211" fill="#b5a1ff">focus</text><text x="165" y="211" fill="#c8f6ed">["Web", "API REST", "Database"]</text>
+    <text x="28" y="242" fill="#b5a1ff">deploy</text><text x="165" y="242" fill="#c8f6ed">["Vercel", "GitHub Pages"]</text>
+  </g>
+  <rect x="750" y="57" width="222" height="190" rx="12" fill="url(#dots)" stroke="#34456d"/>
+  <g transform="translate(861 150)" fill="none" stroke="url(#line)" stroke-width="3"><circle r="64" opacity=".5" stroke-dasharray="3 6"/><circle r="48"/><path d="m-13-17-18 17 18 17m26-34 18 17-18 17M7-24-7 24" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <rect x="28" y="263" width="944" height="2" fill="url(#line)" opacity=".7"/>
+</svg>

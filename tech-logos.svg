@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 368" role="img" aria-labelledby="title desc">
+  <title id="title">Logos de la stack technique</title>
+  <desc id="desc">HTML5, CSS3, JavaScript, React, Node.js, PHP, Laravel, MySQL, Git, GitHub, Vercel et GitHub Pages.</desc>
+  <defs>
+    <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#19243f"/><stop offset="1" stop-color="#10172c"/></linearGradient>
+    <linearGradient id="edge" x2="1" y2="0"><stop stop-color="#627fff"/><stop offset=".5" stop-color="#a565ff"/><stop offset="1" stop-color="#29d7e6"/></linearGradient>
+    <g id="tile"><rect x="1" y="1" width="238" height="110" rx="15" fill="url(#panel)" stroke="#39486d"/><path d="M18 110h204" stroke="url(#edge)" stroke-opacity=".55"/></g>
+  </defs>
+  <g>
+    <g transform="translate(0 0)"><use href="#tile"/><path d="M24 20h48l-5 58-19 7-19-7Z" fill="#e44d26"/><path d="M48 25h19l-4 49-15 5Z" fill="#f16529"/><path d="M34 34h29l-1 7H42l1 7h18l-2 22-11 4-12-4-1-11h7l1 6 5 2 5-2 1-10H36Z" fill="#fff"/><text x="91" y="58" fill="#f2f5ff" font-size="21">HTML5</text></g>
+    <g transform="translate(253 0)"><use href="#tile"/><path d="M24 20h48l-5 58-19 7-19-7Z" fill="#1572b6"/><path d="M48 25h19l-4 49-15 5Z" fill="#33a9dc"/><path d="M34 34h29l-1 7-16 7h15l-2 22-11 4-12-4-1-11h7l1 6 5 2 5-2 1-10H36l-1-7 17-7H35Z" fill="#fff"/><text x="91" y="58" fill="#f2f5ff" font-size="21">CSS3</text></g>
+    <g transform="translate(506 0)"><use href="#tile"/><rect x="23" y="23" width="55" height="55" rx="5" fill="#f7df1e"/><text x="72" y="70" text-anchor="end" fill="#242424" font-size="25" font-weight="700">JS</text><text x="91" y="58" fill="#f2f5ff" font-size="19">JavaScript</text></g>
+    <g transform="translate(759 0)"><use href="#tile"/><g transform="translate(50 51)" stroke="#61dafb" stroke-width="3" fill="none"><ellipse rx="30" ry="11"/><ellipse rx="30" ry="11" transform="rotate(60)"/><ellipse rx="30" ry="11" transform="rotate(120)"/><circle r="4" fill="#61dafb" stroke="none"/></g><text x="91" y="58" fill="#f2f5ff" font-size="21">React</text></g>
+    <g transform="translate(0 126)"><use href="#tile"/><path d="M50 18 76 33v30L50 79 24 63V33Z" fill="#438b42" stroke="#7acb67" stroke-width="2"/><text x="50" y="58" text-anchor="middle" fill="white" font-size="22" font-weight="700">JS</text><text x="91" y="58" fill="#f2f5ff" font-size="21">Node.js</text></g>
+    <g transform="translate(253 126)"><use href="#tile"/><ellipse cx="50" cy="51" rx="32" ry="20" fill="#8993be" stroke="#b8c3ef" stroke-width="2"/><text x="50" y="58" text-anchor="middle" fill="#151c35" font-style="italic" font-size="22" font-weight="700">php</text><text x="91" y="58" fill="#f2f5ff" font-size="21">PHP</text></g>
+    <g transform="translate(506 126)"><use href="#tile"/><g fill="none" stroke="#ff554c" stroke-width="2.7" stroke-linejoin="round"><path d="M24 30 37 23 50 30v28L37 66 24 58Zm13 8 13-8 13 7v28L50 73 37 66Zm13 20 13 7 13-8V38l-13-7-13 7m13 27 13-8M37 38v28"/></g><text x="91" y="58" fill="#f2f5ff" font-size="21">Laravel</text></g>
+    <g transform="translate(759 126)"><use href="#tile"/><g stroke="#50b4dd" stroke-width="2.5" fill="#194361"><path d="M26 36v29c0 13 48 13 48 0V36Z"/><ellipse cx="50" cy="36" rx="24" ry="10"/><path d="M26 51c0 13 48 13 48 0" fill="none"/></g><text x="91" y="58" fill="#f2f5ff" font-size="21">MySQL</text></g>
+    <g transform="translate(0 252)"><use href="#tile"/><path d="M50 17 82 50 50 83 18 50Z" fill="#f05133"/><g stroke="white" stroke-width="3.5" fill="white"><path d="m37 37 25 25M48 48v20"/><circle cx="37" cy="37" r="3"/><circle cx="62" cy="62" r="3"/><circle cx="48" cy="68" r="3"/></g><text x="91" y="58" fill="#f2f5ff" font-size="21">Git</text></g>
+    <g transform="translate(253 252)"><use href="#tile"/><circle cx="50" cy="51" r="30" fill="#f4f6ff"/><path d="M32 45 30 31l13 7q7-3 14 0l13-7-2 14q5 6 3 15-2 11-16 13v8H44v-8q-10-1-14-9-5-1-8-7 6 2 10 4-4-9 0-16Z" fill="#182039"/><text x="91" y="58" fill="#f2f5ff" font-size="21">GitHub</text></g>
+    <g transform="translate(506 252)"><use href="#tile"/><path d="M50 22 82 77H18Z" fill="#f4f6ff"/><text x="91" y="58" fill="#f2f5ff" font-size="21">Vercel</text></g>
+    <g transform="translate(759 252)"><use href="#tile"/><g stroke="#a98aff" fill="none" stroke-width="2.5"><circle cx="50" cy="51" r="27"/><ellipse cx="50" cy="51" rx="12" ry="27"/><path d="M24 51h52M29 36h42M29 66h42"/></g><text x="91" y="52" fill="#f2f5ff" font-size="19">GitHub</text><text x="91" y="72" fill="#b7c5eb" font-size="16">Pages</text></g>
+  </g>
+  <style>text { font-family: Segoe UI, Arial, sans-serif; }</style>
+</svg>

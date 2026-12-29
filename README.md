@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="./banner.svg" alt="Jean-Eudes AVOCEGAMOU — Développeur web full stack au Bénin" width="100%" />
+  <img src="./hero-neon.svg" alt="Jean-Eudes AVOCEGAMOU — Développeur web full stack" width="100%" />
 
   <br />
   <a href="https://eudesavgm-portfolio.vercel.app/">Portfolio</a> ·
@@ -11,22 +11,24 @@
 
 ## À propos
 
-Je suis **Jean-Eudes AVOCEGAMOU**, développeur web full stack au Bénin. Je conçois, développe et mets en ligne des applications web complètes, de l’interface à la base de données. Je travaille notamment sur les outils métier, la billetterie et le commerce en ligne.
+Je suis **Jean-Eudes AVOCEGAMOU**, développeur web full stack. Je conçois, développe et mets en ligne des applications web complètes, de l’interface à la base de données. Je travaille notamment sur les outils métier, la billetterie et le commerce en ligne.
 
-<img src="./terminal.svg" alt="Profil en terminal : développeur web full stack, Bénin, applications web, API REST et données" width="100%" />
+<img src="./terminal-neon.svg" alt="Profil en terminal : développeur web full stack, applications web, API REST et données" width="100%" />
 
 ## Réalisations
 
+<img src="./project-art.svg" alt="Cartes illustrées de CivilEstimator, FESTY GC, U Vibs et Creative Code" width="100%" />
+
 | Projet | Présentation | Technologies et fonctionnalités |
 | --- | --- | --- |
-| [CivilEstimator](https://civilestimator-archinova.store/) | Application de métré et d’estimation pour le BTP au Bénin, développée avec l’équipe ArchiNova. Calcul du DQE et du BPU, export PDF et parcours guidé. | React · moteur de calcul modulaire · 48 tests automatisés |
+| [CivilEstimator](https://civilestimator-archinova.store/) | Application de métré et d’estimation pour le BTP, développée avec l’équipe ArchiNova. Calcul du DQE et du BPU, export PDF et parcours guidé. | React · moteur de calcul modulaire · 48 tests automatisés |
 | [FESTY GC](https://festy-gc.vercel.app/) | Billetterie pour une soirée étudiante avec paiement, génération de tickets et envoi par email. | Billetterie · paiement · tickets PDF/image · email |
 | [U Vibs](https://u-vibs.vercel.app/) | Boutique de vêtements professionnels avec catalogue, promotions et panier. Commande via WhatsApp. | E-commerce · panier · WhatsApp |
 | [Creative Code](https://creativecode-00.github.io/sit/) | Site de l’agence dont je fais partie, avec présentation des services, inscriptions aux formations et formulaire de contact. | Site responsive · inscriptions · formulaires |
 
 ## Stack technique
 
-<img src="./stack.svg" alt="Front-end : HTML5, CSS3, JavaScript, React. Back-end : Node.js, PHP, Laravel, API REST. Données et déploiement : MySQL, Git, GitHub, Vercel, GitHub Pages." width="100%" />
+<img src="./tech-logos.svg" alt="Front-end : HTML5, CSS3, JavaScript, React. Back-end : Node.js, PHP, Laravel, API REST. Données et déploiement : MySQL, Git, GitHub, Vercel, GitHub Pages." width="100%" />
 
 ## Ce que je développe
 

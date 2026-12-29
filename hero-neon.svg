@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 370" role="img" aria-labelledby="title desc">
+  <title id="title">Jean-Eudes Avocegamou — Full Stack Developer</title>
+  <desc id="desc">Bannière bleu nuit, violet et cyan avec un monogramme JE et des anneaux lumineux.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#070b1e"/><stop offset=".52" stop-color="#15133a"/><stop offset="1" stop-color="#06243a"/></linearGradient>
+    <linearGradient id="neon" x2="1" y2=".3"><stop stop-color="#568bff"/><stop offset=".48" stop-color="#b16dff"/><stop offset="1" stop-color="#26e2ed"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#8e54ff" stop-opacity=".6"/><stop offset=".5" stop-color="#574aff" stop-opacity=".23"/><stop offset="1" stop-color="#574aff" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#8dbaff" stroke-opacity=".12"/></pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <clipPath id="clip"><rect width="1100" height="370" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1100" height="370" fill="url(#bg)"/><rect width="1100" height="370" fill="url(#grid)"/>
+    <ellipse cx="845" cy="175" rx="275" ry="210" fill="url(#halo)"/>
+    <g stroke="#7c80ff" stroke-opacity=".25" fill="none" stroke-width="1.5">
+      <path d="M0 316h132l32-32h196l32 32h210l36-36h120M0 333h178l32-32h135l34 34h271l38-38h95M610 0v48l32 32h65l27 27M674 0v34l32 32h62M1005 0v47l-39 39h-46M1100 289h-85l-35-35h-65M1100 313h-104l-40-40h-57"/>
+    </g>
+    <g fill="#42dbe9"><circle cx="132" cy="316" r="3"/><circle cx="602" cy="316" r="3"/><circle cx="707" cy="80" r="3"/><circle cx="1015" cy="289" r="3"/></g>
+    <g transform="translate(835 180)">
+      <g fill="none" stroke="url(#neon)">
+        <circle r="148" stroke-width="1" opacity=".28"/><circle r="137" stroke-width="1" stroke-dasharray="2 7" opacity=".7"/>
+        <path d="M-122-55A134 134 0 0 1 84-105M128 40A134 134 0 0 1-67 116" stroke-width="4" stroke-linecap="round" filter="url(#glow)"/>
+        <circle r="111" stroke-width="1.5" opacity=".55"/><ellipse rx="154" ry="48" transform="rotate(-30)" stroke-width="1.5" opacity=".7"/>
+      </g>
+      <path d="M0-91 79-45 79 45 0 91-79 45-79-45Z" fill="#101633" stroke="url(#neon)" stroke-width="2.5"/>
+      <path d="M0-79 68-39 68 39 0 79-68 39-68-39Z" fill="none" stroke="#7785df" stroke-opacity=".5"/>
+      <g fill="none" stroke="url(#neon)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+        <path d="M-24-35v53c0 17-9 25-24 25h-9M8-35h43M8-35v70h43M8 0h32"/>
+      </g>
+      <g fill="#53e3f1" filter="url(#glow)"><circle cx="-126" cy="-46" r="3"/><circle cx="98" cy="91" r="3"/><circle cx="62" cy="-126" r="3"/></g>
+    </g>
+    <g font-family="Segoe UI,Arial,sans-serif">
+      <rect x="46" y="38" width="188" height="30" rx="15" fill="#182342" stroke="#5263a1"/>
+      <circle cx="62" cy="53" r="4" fill="#2de2d5"/><text x="75" y="58" fill="#b6e8ff" font-size="12" font-weight="700" letter-spacing="1.7">DEVELOPER PROFILE</text>
+      <text x="43" y="133" fill="#f5f7ff" font-size="53" font-weight="700">Jean-Eudes</text>
+      <text x="42" y="192" fill="url(#neon)" font-size="57" font-weight="800">AVOCEGAMOU</text>
+      <text x="46" y="234" fill="#d9e5ff" font-size="25" font-weight="600">Full Stack Web Developer</text>
+      <text x="46" y="267" fill="#a8b9e1" font-size="16">Applications web  ·  API  ·  Déploiement</text>
+    </g>
+    <rect x="46" y="290" width="425" height="3" rx="1.5" fill="url(#neon)"/>
+  </g>
+</svg>
