@@ -35,12 +35,11 @@ Je suis **Jean-Eudes AVOCEGAMOU**, développeur web full stack au Bénin. Je con
 - **API et données** avec modélisation, formulaires et intégrations.
 - **Mise en ligne et suivi** avec hébergement, nom de domaine et corrections après lancement.
 
-## Activité GitHub
+## Le portfolio en chiffres
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=eudes225-01&amp;show_icons=true&amp;hide_border=true&amp;bg_color=111827&amp;title_color=A99AFF&amp;text_color=E0E7F8&amp;icon_color=30D4E8" alt="Statistiques GitHub de eudes225-01" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eudes225-01&amp;layout=compact&amp;hide_border=true&amp;bg_color=111827&amp;title_color=A99AFF&amp;text_color=E0E7F8" alt="Langages des dépôts publics de eudes225-01" width="49%" />
-</div>
+<img src="./portfolio-stats.svg" alt="4 projets en ligne · développement front-end et back-end · conception mobile d’abord" width="100%" />
+
+[Consulter mon activité GitHub](https://github.com/eudes225-01#contributions)
 
 ## Me contacter
 
