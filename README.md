@@ -28,7 +28,7 @@ Je suis **Jean-Eudes AVOCEGAMOU**, développeur web full stack. Je conçois, dé
 
 ## Stack technique
 
-<img src="./tech-logos.svg" alt="Front-end : HTML5, CSS3, JavaScript, React. Back-end : Node.js, PHP, Laravel, API REST. Données et déploiement : MySQL, Git, GitHub, Vercel, GitHub Pages." width="100%" />
+<img src="./tech-logos.svg" alt="Front-end : HTML5, CSS3, JavaScript, React. Back-end : Node.js, PHP, Laravel, API REST. Données et déploiement : MySQL, Git, GitHub, Vercel, Python." width="100%" />
 
 ## Ce que je développe
 
@@ -51,3 +51,4 @@ Je suis **Jean-Eudes AVOCEGAMOU**, développeur web full stack. Je conçois, dé
   <a href="mailto:jeaneudesavocegamou@gmail.com">Envoyer un email</a> ·
   <a href="https://wa.me/22959293484">WhatsApp</a>
 </div>
+<!-- Logos GitHub et Laravel : https://github.com/simple-icons/simple-icons ; logo Python : https://github.com/devicons/devicon -->
