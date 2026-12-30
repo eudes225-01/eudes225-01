@@ -1,7 +1,9 @@
 <div align="center">
 
-  <img src="./hero-neon.svg" alt="Jean-Eudes AVOCEGAMOU — Génie Civil | Archi | Tech | IA" width="100%" />
+  <img src="./hero-neon.svg" alt="Jean-Eudes AVOCEGAMOU — Applications web, architecture et innovation" width="100%" />
 
+  <br />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=900&color=42DBE9&center=true&vCenter=true&width=680&height=48&lines=G%C3%A9nie+Civil+%7C+Archi+%7C+Tech+%7C+IA" alt="Génie Civil | Archi | Tech | IA, texte animé" />
   <br />
   <a href="https://eudesavgm-portfolio.vercel.app/">Portfolio</a> ·
   <a href="https://linkedin.com/in/jean-eudes-avocegamou-0aa10536b">LinkedIn</a> ·
