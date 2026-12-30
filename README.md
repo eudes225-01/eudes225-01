@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="./hero-neon.svg" alt="Jean-Eudes AVOCEGAMOU — Développeur web full stack" width="100%" />
+  <img src="./hero-neon.svg" alt="Jean-Eudes AVOCEGAMOU — Génie Civil | Archi | Tech | IA" width="100%" />
 
   <br />
   <a href="https://eudesavgm-portfolio.vercel.app/">Portfolio</a> ·
